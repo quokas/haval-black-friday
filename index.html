@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HAVAL — Специальное предложение к Чёрной пятнице</title>
+
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz@0,14..32;1,14..32&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="swiper.min.css">
+    <link rel="stylesheet" href="fancybox.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="page-wrapper">
+        <!-- Шапка сайта -->
+        <header class="header">
+            <div class="header__container">
+
+                <!-- Левая часть: Логотип -->
+                <div class="header__block header__block--left">
+                    <a href="/" class="header__logo-link">
+                        <img src="image/logo1.svg" alt="HAVAL" class="header__logo">
+                    </a>
+                </div>
+
+                <!-- Центральная часть: Телефон и иконка (Строго по центру) -->
+                <div class="header__block header__block--center">
+                    <div class="header__phone-row">
+                        <img src="image/icon-phone.svg" alt="Телефон" class="header__phone-icon">
+                        <a href="tel:+70000000000" class="header__phone">+7 000 000 00 00</a>
+                    </div>
+                </div>
+
+                <!-- Правая часть: Адрес -->
+                <div class="header__block header__block--right">
+                    <div class="header__info-wrapper">
+                        <img src="image/point.svg" alt="Маркер" class="header__info-icon">
+                        <div class="header__info">г. Москва, Часы работы с 09:00 до 21:00</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Меню моделей -->
+            <nav class="header__nav">
+                <div class="header__nav-container">
+                    <ul class="header__menu">
+                        <li><a href="#">M6</a></li>
+                        <li><a href="#">DARGO X</a></li>
+                        <li><a href="#">DARGO</a></li>
+                        <li><a href="#">JOLION</a></li>
+                        <li><a href="#">F7x</a></li>
+                        <li><a href="#">F7</a></li>
+                        <li><a href="#">H9</a></li>
+                        <li><a href="#">GWM Poer</a></li>
+                        <li><a href="#">GWM Poer KINGKONG</a></li>
+                        <li class="header__menu-right"><a href="#">ПОДОБРАТЬ КОМПЛЕКТАЦИЮ</a></li>
+                        <li><a href="#">ТЕСТ-ДРАЙВ</a></li>
+                        <li><a href="#">КОНТАКТЫ</a></li>
+                    </ul>
+                </div>
+            </nav>
+        </header>
+
+
+
+
+        <!-- Главный баннер (Hero) с текстом ПОВЕРХ картинки -->
+        <section class="hero">
+            <div class="hero__content">
+                <h1 class="hero__title">Увеличиваем выгоды на HAVAL <br><span>в Химках к Чёрной пятнице!</span></h1>
+                <a href="#modal-callback" data-fancybox class="hero__btn">ЗАФИКСИРОВАТЬ УСЛОВИЯ</a>
+            </div>
+            <div class="hero__image-wrapper">
+                <img src="image/hero-cars.jpg" alt="Haval Lineup" class="hero__main-image">
+            </div>
+        </section>
+        <main class="page-container"></main>
+        <!-- Блок таймера (Строчный формат на светлой плашке) -->
+        <section class="promo-timer">
+            <div class="promo-timer__center-group">
+                <h2 class="promo-timer__title">ОСТАВЬТЕ ЗАЯВКУ И ЗАФИКСИРУЙТЕ УСЛОВИЯ</h2>
+                <div class="promo-timer__widget-container">
+                    <!-- Sinoby Timer -->
+                    <style>
+                        /* Фиксирует высоту таймера до загрузки */
+                        .sinoby-timer[data-sinoby-reserve="sinoby-qkcrzo"] {
+                            display: block;
+                            min-height: 119px;
+                        }
+
+                        @media (max-width:767px) {
+                            .sinoby-timer[data-sinoby-reserve="sinoby-qkcrzo"] {
+                                min-height: 86px;
+                            }
+                        }
+                    </style>
+                    <div class="sinoby-timer" data-sinoby-reserve="sinoby-qkcrzo" data-config='{
+  "type": "fixed-end",
+  "preset": "rings-soft",
+  "schedule": {
+    "endAt": "2026-06-01T00:00:00"
+  },
+  "style": {
+    "digitGap": 8,
+    "digitColor": "#000000",
+    "labelsFont": "Inter, sans-serif",
+    "labelSize": 23,
+    "labelGap": 0,
+    "labelColor": "#000000",
+    "separatorSize": 40,
+    "cardBackgroundColor": "#f3f3f3",
+    "ringCurrentColor": "#00cabf",
+    "ringRemainingColor": "#d2d2d2",
+    "ringThickness": 9,
+    "ringRadius": 26
+  }
+}' data-lazy="true"></div>
+                    <script src="//timer.sinoby.ru/public/assets/embed/timer-core.min.js?v=20260519a"></script>
+                    <!-- /Sinoby Timer -->
+                </div>
+            </div>
+            <a href="#modal-callback" data-fancybox class="flat-btn promo-timer__btn">ЗАФИКСИРОВАТЬ УСЛОВИЯ</a>
+        </section>
+
+        <!-- Каталог автомобилей (Тот самый симпатичный вариант) -->
+        <section class="catalog">
+            <div class="swiper catalog-swiper">
+                <div class="swiper-wrapper catalog__grid">
+
+                    <!-- Карточка 1: HAVAL M6 -->
+                    <article class="swiper-slide card">
+                        <!-- Верхние плашки (бэджи) -->
+                        <div class="card__header">
+                            <div class="card__badges-wrapper">
+                                <span class="card__badge card__badge--cyan-bg">В НАЛИЧИИ</span>
+                                <span class="card__badge card__badge--gray-bg">21 АВТОМОБИЛЬ</span>
+                            </div>
+                        </div>
+
+                        <!-- Информация о модели -->
+                        <div class="card__main-info">
+                            <div class="card__title-row">
+                                <h3 class="card__title">HAVAL M6</h3>
+                                <a href="#modal-callback" data-fancybox class="card__test-drive">
+                                    <img src="image/icon-test-drive.svg" alt="" class="card__test-drive-icon">
+                                    Записаться на тест-драйв
+                                </a>
+                            </div>
+                            <p class="card__benefit">Выгода до <span class="card__price">410 000 ₽</span></p>
+                        </div>
+
+                        <!-- Кликабельная картинка машины -->
+                        <a href="#modal-callback" data-fancybox class="card__image-link">
+                            <div class="card__image-box">
+                                <img src="image/car-m6-white.png" alt="HAVAL M6" class="card__image" loading="lazy">
+                            </div>
+
+                        </a>
+
+                        <!-- Выбор цвета (переключатели) -->
+                        <div class="card__colors">
+                            <span class="card__color-dot card__color-dot--white card__color-dot--active"></span>
+                            <span class="card__color-dot card__color-dot--black"></span>
+                            <span class="card__color-dot card__color-dot--silver"></span>
+                        </div>
+
+                        <!-- Преимущества в 2 колонки с иконками -->
+                        <ul class="card__features">
+                            <li class="card__feature">
+                                <img src="image/icon-gov.svg" alt="" class="card__feature-icon">
+                                <span>Выгода по госпрограмме</span>
+                            </li>
+                            <li class="card__feature">
+                                <img src="image/icon-tradein.svg" alt="" class="card__feature-icon">
+                                <span>Максимальные выгоды по трейд-ин</span>
+                            </li>
+                            <li class="card__feature">
+                                <img src="image/icon-kasko.svg" alt="" class="card__feature-icon">
+                                <span>КАСКО в подарок</span>
+                            </li>
+                            <li class="card__feature">
+                                <img src="image/icon-wheels.svg" alt="" class="card__feature-icon">
+                                <span>Зимние шины в подарок</span>
+                            </li>
+                            <li class="card__feature card__feature--full">
+                                <img src="image/icon-gift.svg" alt="" class="card__feature-icon">
+                                <span>Доп.оборудование на 100 000₽ в подарок</span>
+                            </li>
+                        </ul>
+
+                        <!-- Кнопки без скруглений -->
+                        <div class="card__actions">
+                            <a href="#modal-callback" data-fancybox class="flat-btn flat-btn--cyan">УЗНАТЬ СТОИМОСТЬ</a>
+                            <a href="#modal-callback" data-fancybox class="flat-btn flat-btn--black">РАССЧИТАТЬ
+                                КРЕДИТ</a>
+                            <a href="#modal-callback" data-fancybox class="flat-btn flat-btn--outline">ПОДОБРАТЬ
+                                КОМПЛЕКТАЦИЮ</a>
+                        </div>
+                    </article>
+
+                    <!-- Карточка 2: HAVAL DARGO X -->
+                    <article class="swiper-slide card">
+                        <!-- Верхние плашки (бэджи) -->
+                        <div class="card__header card__header--right">
+                            <span class="card__badge card__badge--cyan">В НАЛИЧИИ</span>
+                        </div>
+
+                        <!-- Информация о модели -->
+                        <div class="card__main-info">
+                            <div class="card__title-row">
+                                <h3 class="card__title">HAVAL DARGO X</h3>
+                                <a href="#modal-callback" data-fancybox class="card__test-drive">
+                                    <img src="image/icon-test-drive.svg" alt="" class="card__test-drive-icon">
+                                    Записаться на тест-драйв
+                                </a>
+                            </div>
+                            <p class="card__benefit">Выгода до <span class="card__price">320 000 ₽</span></p>
+                        </div>
+
+                        <!-- Кликабельная картинка машины -->
+                        <a href="#modal-callback" data-fancybox class="card__image-link">
+                            <div class="card__image-box">
+                                <img src="image/car-dargo-orange.png" alt="HAVAL DARGO X" class="card__image"
+                                    loading="lazy">
+                            </div>
+                        </a>
+
+                        <!-- Выбор цвета (переключатели) -->
+                        <div class="card__colors">
+                            <span class="card__color-dot card__color-dot--orange card__color-dot--active"></span>
+                            <span class="card__color-dot card__color-dot--black"></span>
+                            <span class="card__color-dot card__color-dot--gray-car"></span>
+                            <span class="card__color-dot card__color-dot--white"></span> <!-- Четвертый цвет -->
+                        </div>
+
+                        <!-- Преимущества в 2 колонки с иконками -->
+                        <ul class="card__features">
+                            <li class="card__feature">
+                                <img src="image/icon-gov.svg" alt="" class="card__feature-icon">
+                                <span>Выгода по госпрограмме</span>
+                            </li>
+                            <li class="card__feature">
+                                <img src="image/icon-tradein.svg" alt="" class="card__feature-icon">
+                                <span>Максимальные выгоды по трейд-ин</span>
+                            </li>
+                            <li class="card__feature">
+                                <img src="image/icon-kasko.svg" alt="" class="card__feature-icon">
+                                <span>КАСКО в подарок</span>
+                            </li>
+                            <li class="card__feature">
+                                <img src="image/icon-wheels.svg" alt="" class="card__feature-icon">
+                                <span>Зимние шины в подарок</span>
+                            </li>
+                            <li class="card__feature card__feature--full">
+                                <img src="image/icon-gift.svg" alt="" class="card__feature-icon">
+                                <span>Доп.оборудование на 100 000₽ в подарок</span>
+                            </li>
+                        </ul>
+
+                        <!-- Кнопки без скруглений -->
+                        <div class="card__actions">
+                            <a href="#modal-callback" data-fancybox class="flat-btn flat-btn--cyan">УЗНАТЬ СТОИМОСТЬ</a>
+                            <a href="#modal-callback" data-fancybox class="flat-btn flat-btn--black">РАССЧИТАТЬ
+                                КРЕДИТ</a>
+                            <a href="#modal-callback" data-fancybox class="flat-btn flat-btn--outline">ПОДОБРАТЬ
+                                КОМПЛЕКТАЦИЮ</a>
+                        </div>
+                    </article>
+
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </section>
+        </main>
+        <div class="page-wrapper"></div>
+        <!-- Модалка Fancybox -->
+        <div id="modal-callback" class="modal-form" style="display: none;">
+            <button type="button" class="modal-form__close-btn" data-fancybox-close>&times;</button>
+            <h3 class="modal-form__title modal-form__title-dynamic">Оставить заявку</h3>
+            <p class="modal-form__subtitle">Зафиксируйте максимальную выгоду прямо сейчас</p>
+            <form class="modal-form__body" action="#" method="POST">
+                <input type="tel" name="phone" class="modal-form__input" placeholder="+7 (___) ___-__-__" required>
+                <button type="submit" class="flat-btn flat-btn--cyan modal-form__submit">ОТПРАВИТЬ ЗАЯВКУ</button>
+            </form>
+        </div>
+
+
+        <!-- Твои чистые локальные скрипты -->
+        <script src="js/jquery.min.js"></script>
+        <script src="js/fancybox.min.js"></script>
+        <script src="js/swiper.min.js"></script>
+        <script src="script.js"></script>
+</body>
+
+</html>
