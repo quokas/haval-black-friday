@@ -945,3 +945,142 @@ body {
     height: 30px;
     margin-top: -3px;
 }
+
+/* ==========================================================================
+   ФИНАЛЬНЫЙ АДАПТИВ ПОД МОБИЛЬНЫЕ УСТРОЙСТВА (ШИРИНА ЭКРАНА <= 768PX)
+   ========================================================================== */
+@media (max-width: 768px) {
+
+    /* 1. Глобальные контейнеры */
+    .page-wrapper,
+    .page-container {
+        width: 100%;
+        max-width: 100%;
+        padding: 0 15px;
+    }
+
+    /* 2. Адаптив Шапки */
+    .header__container {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 10px;
+        text-align: center;
+    }
+
+    .header__block {
+        width: 100%;
+        align-items: center;
+        text-align: center;
+    }
+
+    .header__block--left {
+        align-items: center;
+    }
+
+    .header__block--right {
+        align-items: center;
+    }
+
+    .header__logo {
+        height: 28px;
+    }
+
+    .header__phone {
+        font-size: 18px;
+    }
+
+    .header__info {
+        font-size: 13px;
+    }
+
+    /* 3. Мобильное Меню Моделей (делаем свайп-скролл, как на реальных сайтах) */
+    .header__menu {
+        padding: 12px 10px;
+        gap: 16px;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        justify-content: flex-start;
+    }
+
+    .header__menu a {
+        font-size: 10px;
+    }
+
+    /* 4. Баннер Hero */
+    .hero__content {
+        position: relative;
+        top: 0;
+        left: 0;
+        transform: none;
+        padding: 25px 10px;
+    }
+
+    .hero__title {
+        font-size: 24px;
+        margin-bottom: 15px;
+    }
+
+    .hero__btn {
+        max-width: 100%;
+        padding: 14px 20px;
+    }
+
+    /* 5. Плашка таймера (перестраиваем в вертикальный стек) */
+    .promo-timer {
+        flex-direction: column;
+        padding: 20px 15px;
+        margin: 30px 0;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .promo-timer .promo-timer__title {
+        text-align: center;
+        max-width: 100%;
+        font-size: 14px;
+    }
+
+    .promo-timer__widget-container {
+        min-width: 100%;
+        width: 100%;
+    }
+
+    .promo-timer .promo-timer__btn {
+        max-width: 100%;
+        margin: 0;
+    }
+
+    /* 6. Каталог автомобилей (переключаем Grid на 1 колонку) */
+    .catalog__grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .card {
+        padding: 20px 15px;
+    }
+
+    .card__title-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 5px;
+    }
+
+    .card__test-drive {
+        font-size: 14px;
+    }
+
+    .card .card__image-box {
+        height: 180px;
+        background-size: contain;
+    }
+
+    .card__features {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .card__feature--full {
+        grid-column: span 1;
+    }
+}
